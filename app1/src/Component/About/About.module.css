@@ -1,0 +1,24 @@
+.aboutSection {
+    background-color: #1abc9c;
+    min-height: 100vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.line {
+    width: 80px;
+    height: 4px;
+    background-color: white;
+    margin: 0 15px;
+}
+
+/* تعديل: التحكم في حجم خط الفقرات 
+   يمكنك تغيير 18px إلى 16px أو 14px حسب رغبتك
+*/
+.smallText {
+    font-size: 18px; /* جرب 16px لو لسه كبير */
+    line-height: 1.6; /* مسافة بين السطور للقراءة المريحة */
+}

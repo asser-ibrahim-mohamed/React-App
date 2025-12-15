@@ -1,0 +1,43 @@
+/* تنسيق الحاوية الرئيسية للصفحة */
+.home {
+    background-color: #1ABC9C; /* اللون الأخضر */
+    min-height: 100vh;         /* تغطي ارتفاع الشاشة بالكامل */
+    min-width: 98.8vw;
+    display: flex;             /* تفعيل الفليكس */
+    flex-direction: column;    /* العناصر تحت بعض */
+    justify-content: center;   /* توسيط رأسي */
+    align-items: center;       /* توسيط أفقي */
+    color: white;              /* لون النصوص أبيض */
+}
+
+/* تنسيق الصورة */
+.avatar {
+    width: 250px; /* تكبير الصورة لتناسب التصميم */
+    margin-bottom: 1.5rem;
+}
+
+/* تنسيق العنوان */
+.heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* تنسيق الفاصل (النجمة والخطوط) */
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0; /* مسافة فوق وتحت */
+}
+
+.line {
+    width: 80px;
+    height: 4px;
+    background-color: white;
+    margin: 0 15px;
+}
+
+.star {
+    font-size: 1.2rem;
+}

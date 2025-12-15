@@ -1,0 +1,74 @@
+
+
+.heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+}
+
+/* الفواصل */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.line {
+  width: 70px;
+  height: 4px;
+  background-color: #2c3e50;
+  margin: 0 10px;
+}
+
+.star {
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+/* صندوق الفورم */
+.formContainer {
+  width: 550px; /* العرض صغير وملموم */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* تنسيق الحقل (Input) */
+.input {
+  width: 100%;
+  margin-bottom: 20px;        /* مسافة بين كل حقل والآخر */
+  border: none !important;    /* إزالة الحدود المربعة */
+  border-bottom: 1px solid #dee2e6 !important; /* وضع خط سفلي فقط */
+  border-radius: 0 !important; /* إزالة الحواف الدائرية */
+  box-shadow: none !important; /* إزالة الوهج الأزرق الافتراضي */
+  background-color: transparent;
+}
+
+/* عند الضغط داخل الحقل */
+.input:focus {
+  border-bottom-color: #1abc9c !important; /* تغيير لون الخط للأخضر */
+}
+
+/* تغيير لون الـ Placeholder (النص الرمادي) */
+.input::placeholder {
+ 
+  font-size: 0.95rem; /* حجم خط صغير ومناسب */
+}
+
+/* تنسيق الزر */
+.button {
+  background-color: #1abc9c;
+  color: white;
+  padding:5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #16a085;
+}

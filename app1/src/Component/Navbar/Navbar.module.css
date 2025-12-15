@@ -1,0 +1,26 @@
+/* تنسيق الشريط كامل */
+.nav {
+    background-color: #2C3E50 !important; /* اللون الكحلي الغامق */
+    padding: 24px 0; /* تكبير سمك الناف بار زي الصورة */
+    text-transform: uppercase; /* جعل الحروف كابيتال */
+}
+
+/* تنسيق اللوجو */
+.logo {
+    color: white !important;
+    font-size: 24px;
+    font-weight: 700; /* خط عريض */
+}
+
+/* تنسيق الروابط */
+.link {
+    color: white !important;
+    font-weight: 500;
+    margin: 0 10px; /* مسافة بين اللينكات */
+}
+
+/* تنسيق الرابط النشط (لما تكون واقف في الصفحة) */
+.link:global(.active) {
+    background-color: #1abc9c; 
+    border-radius: 5px;
+}

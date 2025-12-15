@@ -1,0 +1,44 @@
+
+.footerSection {
+    background-color: #2C3E50;
+    color: white;
+    padding: 5px 0; 
+}
+
+
+.copyright {
+    background-color: #1a252f;
+    color: white;
+  
+}
+
+
+.icon {
+    border: 1px solid white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+
+.icon:hover {
+    background-color: white;
+    color: #2C3E50;
+}
+
+h3 {
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+}
+
+p {
+    font-size: 1rem;
+}
